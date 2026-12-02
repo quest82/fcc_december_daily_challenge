@@ -1,12 +1,12 @@
 def to_snake(camel):
-    answer = []
-    for letter in list(camel):
-        if letter.isupper():
-            print(letter)
-            answer.append(f"_{letter.lower()}")
-        else:
-            answer.append(letter)
+    answer = [f"_{letter.lower()}"  if letter.isupper() else letter for letter in list(camel)]
+    # for letter in list(camel):
+    #     if letter.isupper():
+    #         print(letter)
+    #         answer.append(f"_{letter.lower()}")
+    #     else:
+    #         answer.append(letter)
 
     return "".join(answer)
 
-to_snake('camelCase')
+print(to_snake('camelCase'))
