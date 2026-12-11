@@ -1,6 +1,7 @@
 def convert_list_item(markdown):
     s = [letter for letter in markdown.strip()]
     dot_post = s.index('.')
+    
     cut = s[:dot_post]
 
     if not any(x.isdigit() for x in cut):
